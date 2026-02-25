@@ -1,0 +1,30 @@
+# Compiled class files
+*.class
+
+# Log files
+*.log
+
+# BlueJ files
+*.ctxt
+
+# Package files
+*.jar
+*.war
+*.ear
+
+# Virtual machine crash logs
+hs_err_pid*
+
+# IDE folders
+.idea/
+.vscode/
+*.iml
+
+# Build folders
+/target/
+/build/
+/out/
+
+# OS generated files
+.DS_Store
+Thumbs.db
